@@ -19,7 +19,7 @@
 
 关于梯子，或许可以看我的这篇文章（推荐 clash verge）：
 
-https【:】//xu-an【.】gitbook.io/life/untitled/guan-yu-ke-xue-cong-ji-ben-su-yang-tan-qi
+https【:】//xu-an【.】gitbook.io/life/untitled/tizi
 
 不在一线城市的话，可能部分地区的运营商会对链接进行屏蔽（或 DNS 污染）。别慌，换流量访问试试。
 
